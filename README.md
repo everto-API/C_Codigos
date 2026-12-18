@@ -8,4 +8,7 @@ I will talk a little about the 2026.2, during this course I studied the skeleton
 - And others things you see in this course.
 
 For the final course task, I was requested to take a picture of a object that was projected with some camera matrixes. I did it using C and, for an extra, i did this GIF:
-![Rotação](IntroCompGraf/130_Foto/AgoraXYZ.gif)
+
+<p align="center">
+  <img src="IntroCompGraf/130_Foto/AgoraXYZ.gif" width="480" alt="Rotação">
+</p>
