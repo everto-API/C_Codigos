@@ -46,7 +46,7 @@ void main(int argc, char **argv){
  M.g = malloc(3*M.v*sizeof(double));
  for(i=0;i<M.v;i++) fscanf(f1,"%lf %lf %lf\n",&M.g[i][0],&M.g[i][1],&M.g[i][2]);
  
- M.T = malloc(((M.a<<1)+M.f)*sizeof(short int));
+ M.T = malloc(M.f * 4 * sizeof(short int));
  for(k=M.T,i=0;i<M.f;i++){
   fscanf(f1,"%hu",k);
   K=*k++;
